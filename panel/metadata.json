@@ -1,0 +1,7 @@
+{
+  "uuid": "usbmonitor@brke",
+  "name": "USB Monitor",
+  "description": "Control the USB Monitor user service from the GNOME panel",
+  "shell-version": ["51"],
+  "version": 1
+}

@@ -1,0 +1,10 @@
+[Unit]
+Description=USB Monitor V2 on GNOME
+PartOf=graphical-session.target
+
+[Service]
+Type=simple
+WorkingDirectory=%h/USBMonitorV2
+Environment=PATH=%h/Android/Sdk/platform-tools:%h/.local/bin:/usr/local/bin:/usr/bin:/bin
+ExecStart=/bin/bash %h/USBMonitorV2/start.sh
+TimeoutStopSec=10
